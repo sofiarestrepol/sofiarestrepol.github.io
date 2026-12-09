@@ -1,0 +1,11 @@
+{
+  "vault": "/Users/sofiarestrepol/Library/Mobile Documents/com~apple~CloudDocs/Obsidian/sofiarestrepol",
+  "output": "content",
+  "home": {
+    "note": "Contexto/Home.md",
+    "title": "Sofía Restrepo López"
+  },
+  "ignore": [".obsidian", ".trash", ".DS_Store"],
+  "stripCodeBlocks": ["breadcrumbs"],
+  "keep": []
+}
