@@ -15,6 +15,7 @@
     "quartz": "./quartz/bootstrap-cli.mjs",
     "sync": "node scripts/sync-obsidian.mjs",
     "sync:check": "node scripts/sync-obsidian.mjs --dry-run",
+    "publicar": "node scripts/publicar.mjs",
     "docs": "npx quartz build --serve -d docs",
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",
