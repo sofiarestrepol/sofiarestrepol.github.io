@@ -1,3 +1,22 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+a, a.internal {
+  text-decoration: none !important;
+  background: transparent !important;
+}
+// ── Noche: modo editor de código ──
+:root[saved-theme="dark"] body {
+  font-family: var(--headerFont);
+  font-size: 0.95em;
+}
+
+:root[saved-theme="dark"] article :is(h2, h3, h4)::before {
+  content: "# ";
+  color: var(--gray);
+}
+
+// ── Selección de texto ──
+::selection {
+  background: var(--textHighlight);
+}

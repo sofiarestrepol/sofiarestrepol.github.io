@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: "sofiarestrepol 🥑"
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -16,30 +16,30 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      header: IBM Plex Mono
+      body: IBM Plex Sans
+      code: JetBrains Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f5f5ef"
+        lightgray: "#dfe4d8"
+        gray: "#a4ad9e"
+        darkgray: "#3a443c"
+        dark: "#1e2320"
+        secondary: "#4e7a68"
+        tertiary: "#d4906c"
+        highlight: rgba(168, 196, 160, 0.22)
+        textHighlight: "#c9b8e888"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#1a1b26"
+        lightgray: "#2a2c3d"
+        gray: "#5a5f7d"
+        darkgray: "#c0c4d9"
+        dark: "#e4e6f1"
+        secondary: "#8fb4e8"
+        tertiary: "#b49cf0"
+        highlight: rgba(143, 180, 232, 0.12)
+        textHighlight: "#7c6bb066"
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -55,7 +55,7 @@ plugins:
     options:
       theme:
         light: github-light
-        dark: github-dark
+        dark: tokyo-night
       keepBackground: false
     order: 20
   - source: "@quartz-community/obsidian-flavored-markdown"
@@ -227,7 +227,7 @@ plugins:
       position: afterBody
       priority: 10
   - source: "@quartz-community/footer"
-    enabled: true
+    enabled: false
     options:
       links:
         GitHub: https://github.com/jackyzha0/quartz
