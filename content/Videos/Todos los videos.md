@@ -1,14 +1,14 @@
 ---
 publish: true
 created: 2026-12-01T23:11:27.550Z
-modified: 2026-12-30T05:47:41.928Z
+modified: 2026-12-30T06:49:09.777Z
 ---
 
 
 Este es un índice de todos los videos del proyecto, en un intento de dividirlo por secciones, temporadas, o videos relacionados. Pero a fin de cuentas todo se conecta, entonces el grafo es una representación visual de la red (o *el micelio*) que es este proyecto.
 
 **Insertar video trailer del video de índice**
-### [[Video Base - Índice|Ver Índice]]
+### [[Índice|Ver Índice]]
 👆🏼 aquí todos los capítulos que están abiertos y sus respectivas ramas. Hay muchas vacías (*perdón*). Este ecosistema todavía está en construcción. Ténganme paciencia.
 
 
@@ -34,6 +34,7 @@ Aquí recaí y pausé el proyecto 😋
 
 #### Temporada 2
 Aquí empecé a grabar en horizontal y me enamoré de la cámara. Aún no sabía cómo organizar este proyecto entonces subí dos videos y medio en un año 👍🏼 pero por fin vieron un 1% de lo que hay detrás de este proyectillo.
+**insertar trailer depresion adiccion y marihuana**
 
 1. [Depresión, Adicción y Marihuana](https://www.youtube.com/watch?v=sW_mznfV8LQ)
 2. [El cannabis, Francia y un microscopio](https://www.youtube.com/watch?v=wtOCRc4VNyM&t=1s)
@@ -44,6 +45,6 @@ Quedan aprox 15 videos semi editados de esta temporada que nunca publiqué pero 
 #### Temporada 3
 Aquí vamos, pero esta vez el proyecto no sigue un orden cronológico, ahora es una red donde cada capítulo es un nodo y *todooo está conectado*.
 
-1. **[[Video Base - Índice|Índice]]**: Una guía de algunos de los capítulos que tenemos abiertos en este momento y las ramas que se desprenden de cada uno. 
+1. **[[Índice|Índice]]**: Una guía de algunos de los capítulos que tenemos abiertos en este momento y las ramas que se desprenden de cada uno. 
 	1. [[El CBD y el THC]]: Video informativo sobre los cannabinoides principales de la planta de cannabis y sus efectos en la mente.
 
