@@ -164,6 +164,16 @@ plugins:
       priority: 50
   - source: "@quartz-community/graph"
     enabled: true
+    options:
+      localGraph:
+        depth: 3
+        scale: 1.4
+        fontSize: 0.8
+        opacityScale: 5
+      globalGraph:
+        scale: 1.1
+        fontSize: 0.7
+        opacityScale: 5
     layout:
       position: right
       priority: 10

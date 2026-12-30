@@ -41,3 +41,8 @@ article :is(em, i) {
 :root[saved-theme="dark"] article :is(em, i) {
   color: #e0a98a; // noche: durazno
 }
+
+// ── Grafo local más alto ──
+.graph > .graph-outer {
+  height: 400px;
+}
