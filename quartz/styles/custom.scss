@@ -11,9 +11,13 @@ a, a.internal {
   font-size: 0.95em;
 }
 
-:root[saved-theme="dark"] article :is(h2, h3, h4)::before {
-  content: "# ";
-  color: var(--gray);
+// ── Títulos con color propio ──
+:is(h1, h2, h3, h4, h5, h6) {
+  color: #6a5a8c; // día: morado suave
+}
+
+:root[saved-theme="dark"] :is(h1, h2, h3, h4, h5, h6) {
+  color: #b49cf0; // noche: lavanda
 }
 
 // ── Selección de texto ──
