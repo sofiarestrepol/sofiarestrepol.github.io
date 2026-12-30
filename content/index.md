@@ -2,7 +2,7 @@
 publish: true
 title: Home
 created: 2026-11-04T22:19:14.932Z
-modified: 2026-12-30T05:52:48.650Z
+modified: 2026-12-30T06:23:46.931Z
 ---
 
 Holaa 👋🏼
