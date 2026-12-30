@@ -2,14 +2,14 @@
 publish: true
 title: Home
 created: 2026-11-04T22:19:14.932Z
-modified: 2026-12-30T06:23:46.931Z
+modified: 2026-12-30T06:28:21.568Z
 ---
 
 Holaa 👋🏼
 
 Este rinconcito del internet es un espacio donde documento mi mente y busco conexiones que me ayuden a entenderla. Bienvenidos a esas conexiones. 
 
-[[VIDEOS|Los links a los videos y toda la info sobre cada uno la encuentran aquí <3]]
+[[Todos los videos|Los links a los videos y toda la info sobre cada uno la encuentran aquí <3]]
 
 ### ¿Quién soy yopp?
 Yo soy [Sofi](https://www.instagram.com/sofiarestrepol/). Soy bióloga, desarrolladora de software y vivo enamorada de la exploración neurobiológica de las sustancias psicoactivas. Hablo de ciencia y tecnología, de la inteligencia artificial y sus dos caras, del cannabis y otras medicinas, de la depresión y los trastornos que la acompañan, de las adicciones y los excesos, y de los altos y bajos de la existencia.
@@ -20,7 +20,7 @@ Este espacio nació en un intento de ponerle un orden a mis pensamientos. Empez�
 ### Proyectos
 Estos últimos años me he enfocado en navegar la intersección entre la ciencia, la tecnología y la psicodelia a través de proyectos de investigación y divulgación.
 
-Principalmente, mi tesis, un [[Predicción de Riesgo del Consumo de SPA|modelo de inteligencia artificial]] para predecir el nivel de riesgo del consumo de cannabis y psilocibina en un tratamiento psicoterapéutico, y un [[VIDEOS|proyecto de documentación]] que se ha convertido en mi vida entera donde hablamos de *todo*.
+Principalmente, mi tesis, un [[Predicción de Riesgo del Consumo de SPA|modelo de inteligencia artificial]] para predecir el nivel de riesgo del consumo de cannabis y psilocibina en un tratamiento psicoterapéutico, y un [[Todos los videos|proyecto de documentación]] que se ha convertido en mi vida entera donde hablamos de *todo*.
 
 
 ### Contacto
