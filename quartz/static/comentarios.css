@@ -1,0 +1,19 @@
+#comentarios { margin: 2rem 0; }
+#comentarios h3 { margin-bottom: 0.5rem; }
+.comentarios-aviso { color: var(--gray); font-size: 0.9rem; }
+.comentarios-lista { list-style: none; padding: 0; margin: 0 0 1rem 0; }
+.comentario { border-left: 3px solid var(--tertiary); padding: 0.25rem 0 0.25rem 0.75rem; margin: 0.75rem 0; }
+.comentario p { margin: 0.25rem 0 0 0; white-space: pre-wrap; }
+.comentario-cabecera span { color: var(--gray); font-size: 0.85rem; }
+.comentarios-form { display: flex; flex-direction: column; gap: 0.5rem; }
+.comentarios-form input, .comentarios-form textarea {
+  font: inherit; color: var(--darkgray); background: var(--light);
+  border: 1px solid var(--lightgray); border-radius: 6px; padding: 0.5rem;
+}
+.comentarios-form button {
+  align-self: flex-start; font: inherit; cursor: pointer; color: var(--light);
+  background: var(--secondary); border: none; border-radius: 6px; padding: 0.4rem 1rem;
+}
+.comentarios-form button:disabled { opacity: 0.6; cursor: wait; }
+.comentarios-estado { font-size: 0.9rem; color: var(--gray); }
+.comentarios-trampa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
