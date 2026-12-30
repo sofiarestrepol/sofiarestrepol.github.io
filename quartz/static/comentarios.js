@@ -3,8 +3,8 @@
 // Llena estos dos valores tú misma desde Supabase > Project Settings > API
 // (la URL del proyecto y la llave pública "anon" o "publishable", nunca la "service_role" ni la "secret").
 ;(() => {
-  const SUPABASE_URL = ""
-  const SUPABASE_KEY = ""
+  const SUPABASE_URL = "https://hidcrbouljyjlfinpvme.supabase.co"
+  const SUPABASE_KEY = "sb_publishable_TVTO3ceuBEHF62mIwdz8Mg_eihhOoKK"
 
   // Páginas sin comentarios (por su dirección). Agrega o quita las que quieras.
   const SIN_COMENTARIOS = ["404"]
