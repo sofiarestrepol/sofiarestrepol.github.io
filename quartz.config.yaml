@@ -22,7 +22,7 @@ configuration:
     colors:
       lightMode:
         light: "#f5f5ef"
-        lightgray: "#dfe4d8"
+        lightgray: "#bfc8b7"
         gray: "#a4ad9e"
         darkgray: "#3a443c"
         dark: "#1e2320"
@@ -32,7 +32,7 @@ configuration:
         textHighlight: "#c9b8e888"
       darkMode:
         light: "#1a1b26"
-        lightgray: "#2a2c3d"
+        lightgray: "#3f4361"
         gray: "#5a5f7d"
         darkgray: "#c0c4d9"
         dark: "#e4e6f1"
@@ -188,6 +188,7 @@ plugins:
   - source: "@quartz-community/backlinks"
     enabled: true
     layout:
+      display: desktop-only
       position: right
       priority: 50
   - source: "@quartz-community/article-title"
