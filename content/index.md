@@ -2,7 +2,7 @@
 publish: true
 title: Home
 created: 2026-11-04T22:19:14.932Z
-modified: 2026-12-30T05:46:29.006Z
+modified: 2026-12-30T05:52:48.650Z
 ---
 
 Holaa 👋🏼
@@ -26,7 +26,7 @@ Principalmente, mi tesis, un [[Predicción de Riesgo del Consumo de SPA|modelo d
 ### Contacto
 - [Youtube](https://www.youtube.com/@sofiarestrepol)
 - [Instagram](https://www.instagram.com/sofiarestrepol/)
-- [LinkedIn](linkedin.com/in/sofiarestrepol)
+- [LinkedIn](https://www.linkedin.com/in/sofiarestrepol/)
 - [Correo](mailto:sofiarestrepol@gmail.com)
 
 ### Disclaimers
