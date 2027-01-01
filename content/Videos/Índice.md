@@ -1,12 +1,10 @@
 ---
 publish: true
 created: 2026-12-29T03:47:45.314Z
-modified: 2027-01-01T00:41:51.186Z
+modified: 2027-01-01T11:10:10.952Z
 ---
 
-**Trailer:**
-
-**Video completo** aquí 
+![](https://www.youtube.com/watch?v=T07UbriI7sY)
 
 Solo están publicados los títulos que están en negrita (por ahora el trailer del capítulo sobre [[El CBD y el THC|el CBD y el THC]]). Me cuentan cuáles de los otros les interesan pa priorizarlos. Gracias los tqm.
 

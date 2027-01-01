@@ -1,11 +1,11 @@
 ---
 publish: true
 created: 2026-12-01T23:11:27.550Z
-modified: 2027-01-01T09:20:09.074Z
+modified: 2027-01-01T11:10:57.042Z
 ---
 
 
-Este es un índice de todos los videos del proyecto, en un intento de dividirlo por secciones, temporadas, o videos relacionados. Pero a fin de cuentas todo se conecta, entonces el grafo es una representación visual de la red (o *el micelio*) que es este proyecto.
+Este es un índice de todos los videos del proyecto, en un intento de dividirlo por secciones, temporadas, o videos relacionados. Pero a fin de cuentas todo se conecta, entonces [el grafo](#grafo) es una representación visual de la red (o *el micelio*) que es este proyecto.
 
 
 ### [[Índice|Ver Índice]]
