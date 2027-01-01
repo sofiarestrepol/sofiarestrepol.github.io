@@ -2,10 +2,10 @@
 publish: true
 title: sofiarestrepol
 created: 2026-12-31T18:47:41.158Z
-modified: 2027-01-01T10:05:01.516Z
+modified: 2027-01-01T10:26:06.680Z
 ---
 
-
+# Home
 
 Holaa 👋🏼 
 
