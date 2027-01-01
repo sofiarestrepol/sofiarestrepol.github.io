@@ -55,3 +55,8 @@ article :is(em, i) {
     font-size: 112.5%;
   }
 }
+
+// ── Foto del grafo: se puede tocar para abrir el grafo real ──
+img[alt="grafo" i] {
+  cursor: pointer;
+}
