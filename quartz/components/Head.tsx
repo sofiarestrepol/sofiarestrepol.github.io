@@ -98,6 +98,7 @@ export default (() => {
           .filter((resource) => resource.loadTime === "beforeDOMReady")
           .map((res) => JSResourceToScriptElement(res, true))}
         <script src={joinSegments(baseDir, "static/graph-labels.js")} defer />
+        <script src={joinSegments(baseDir, "static/graph-link.js")} defer />
         {additionalHead.map((resource) => {
           if (typeof resource === "function") {
             return resource(fileData)
