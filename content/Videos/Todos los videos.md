@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-01T23:11:27.550Z
-modified: 2027-01-01T11:10:57.042Z
+modified: 2027-01-01T11:12:27.604Z
 ---
 
 
@@ -10,7 +10,7 @@ Este es un índice de todos los videos del proyecto, en un intento de dividirlo 
 
 ### [[Índice|Ver Índice]]
 ![](https://www.youtube.com/watch?v=T07UbriI7sY)
-👆🏼 aquí todos los capítulos que están abiertos y sus respectivas ramas. Hay muchas vacías (*perdón*). Este ecosistema todavía está en construcción. Ténganme paciencia.
+**[[Índice|👆🏼 aquí todos los capítulos que están abiertos y sus respectivas ramas.]]** Hay muchas vacías (*perdón*). Este ecosistema todavía está en construcción. Ténganme paciencia.
 
 
 
