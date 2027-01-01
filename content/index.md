@@ -1,8 +1,8 @@
 ---
 publish: true
-title: Home
+title: sofiarestrepol
 created: 2026-12-31T18:47:41.158Z
-modified: 2027-01-01T09:33:22.674Z
+modified: 2027-01-01T09:50:18.621Z
 ---
 
 
@@ -23,6 +23,7 @@ Este rinconcito del internet es un espacio donde documento mi mente y busco cone
 Yo soy [Sofi](https://www.instagram.com/sofiarestrepol/). Soy bióloga, desarrolladora de software y vivo enamorada de la exploración neurobiológica de las sustancias psicoactivas. Hablo de ciencia y tecnología, de la inteligencia artificial y sus dos caras, del cannabis y otras medicinas, de la depresión y los trastornos que la acompañan, de las adicciones y los excesos, y de los altos y bajos de la existencia.
 
 ### ¿Qué es esto?  
+![[Pasted image 20270101045017.png]]
 Este espacio nació en un intento de ponerle un orden a mis pensamientos. Empezó siendo un orden cronológico, pero con el tiempo entendí que necesitaba un árbol, un grafo, un _micelio._ [Obsidian](https://obsidian.md/) es una plataforma que permite crear conexiones entre notas de [markdown](https://markdown.es/) y visualizarlas a través de un grafo. Es extremadamente personalizable, y me cambió la vida poder ver gráficamente cómo funcionan mis pensamientos. _Una obra de arte_.
 
 ### Proyectos  
