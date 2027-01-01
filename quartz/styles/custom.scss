@@ -58,8 +58,9 @@ article :is(em, i) {
 }
 
 // ── Letra más grande en computador ──
-// Agranda todo un 12,5 % (de 16 a 18 px) solo en pantallas grandes.
-@media #{$desktop} {
+// Agranda todo un 12,5 % (de 16 a 18 px) en pantallas de computador y tablet;
+// en celular queda igual.
+@media (min-width: 800px) {
   html {
     font-size: 112.5%;
   }
