@@ -1,19 +1,16 @@
 ---
 publish: true
 created: 2026-12-01T23:11:27.550Z
-modified: 2026-12-30T06:49:09.777Z
+modified: 2027-01-01T00:55:52.344Z
 ---
 
 
 Este es un índice de todos los videos del proyecto, en un intento de dividirlo por secciones, temporadas, o videos relacionados. Pero a fin de cuentas todo se conecta, entonces el grafo es una representación visual de la red (o *el micelio*) que es este proyecto.
 
-**Insertar video trailer del video de índice**
+
 ### [[Índice|Ver Índice]]
+![](https://www.youtube.com/watch?v=T07UbriI7sY)
 👆🏼 aquí todos los capítulos que están abiertos y sus respectivas ramas. Hay muchas vacías (*perdón*). Este ecosistema todavía está en construcción. Ténganme paciencia.
-
-
-
-
 
 
 
@@ -34,7 +31,7 @@ Aquí recaí y pausé el proyecto 😋
 
 #### Temporada 2
 Aquí empecé a grabar en horizontal y me enamoré de la cámara. Aún no sabía cómo organizar este proyecto entonces subí dos videos y medio en un año 👍🏼 pero por fin vieron un 1% de lo que hay detrás de este proyectillo.
-**insertar trailer depresion adiccion y marihuana**
+![](https://www.youtube.com/watch?v=sW_mznfV8LQ)
 
 1. [Depresión, Adicción y Marihuana](https://www.youtube.com/watch?v=sW_mznfV8LQ)
 2. [El cannabis, Francia y un microscopio](https://www.youtube.com/watch?v=wtOCRc4VNyM&t=1s)

@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-29T03:47:45.314Z
-modified: 2026-12-30T06:57:45.289Z
+modified: 2027-01-01T00:41:51.186Z
 ---
 
 **Trailer:**
@@ -10,9 +10,9 @@ modified: 2026-12-30T06:57:45.289Z
 
 Solo están publicados los títulos que están en negrita (por ahora el trailer del capítulo sobre [[El CBD y el THC|el CBD y el THC]]). Me cuentan cuáles de los otros les interesan pa priorizarlos. Gracias los tqm.
 
-1. 💎 Min x: *Obsidian:* El contexto de cómo llegué a esta plataforma y la construcción de este mapa que iremos desarrollando.
-2. 🍁 Min x: *Delta 8 Session:* Conversaciones bajo los efectos del THC Delta 8 (accidentalmente)
-	1. 🌱Min x: **[[El CBD y el THC]]:** Trailer de un video informativo sobre los cannabinoides principales de la planta de cannabis y sus efectos en la mente.
+1. 💎 *Obsidian:* El contexto de cómo llegué a esta plataforma y la construcción de este mapa que iremos desarrollando.
+2. 🍁 *Delta 8 Session:* Conversaciones bajo los efectos del THC Delta 8 (accidentalmente)
+	1. 🌱 **[[El CBD y el THC]]:** Trailer de un video informativo sobre los cannabinoides principales de la planta de cannabis y sus efectos en la mente.
 3. 🏝️ *San Pacho:* Viajecito al Caribe chocoano con mis amigos. Mucha magia y mucha paz.
 4. 💾 *Disco Duro Sessions:* Una sección donde chismoseamos notas, audios y videos de estos últimos años a través de la depresión, el abuso de sustancias, y los intentos de atravesar la existencia.
 5. 🌝 *Eclipse lunar en la Tatacoa:* Un viaje improvisado a un campamento interestelar para un curso de astrofotografía en el desierto de la Tatacoa para ver un eclipse lunar. Sin palabras.
