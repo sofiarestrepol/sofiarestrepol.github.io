@@ -2,6 +2,14 @@
 // El plugin del grafo deja los nombres invisibles hasta el primer evento de zoom,
 // así que aquí le damos un "toque" de zoom imperceptible a cada grafo que aparezca.
 (function () {
+  // En el grafo, la home se llama "Home" (la pestaña sigue diciendo "sofiarestrepol").
+  // fetchData es la lista de notas que Quartz carga y que el grafo usa para los nombres.
+  if (typeof fetchData !== "undefined") {
+    fetchData.then((data) => {
+      if (data && data.index) data.index.title = "Home"
+    })
+  }
+
   function nudge(canvas) {
     const r = canvas.getBoundingClientRect()
     canvas.dispatchEvent(
