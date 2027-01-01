@@ -2,7 +2,7 @@
 publish: true
 title: Home
 created: 2026-12-31T18:47:41.158Z
-modified: 2027-01-01T01:19:13.647Z
+modified: 2027-01-01T09:25:35.127Z
 ---
 
 
@@ -18,6 +18,7 @@ Este rinconcito del internet es un espacio donde documento mi mente y busco cone
 El grafo muestra cómo se conecta todo este proyecto y una forma de recorrer esta página web. Es la representación gráfica de mi mente 🌝
 
 ### ¿Quién soy yopp?  
+![[IMG_8480 comp.jpg]]
 Yo soy [Sofi](https://www.instagram.com/sofiarestrepol/). Soy bióloga, desarrolladora de software y vivo enamorada de la exploración neurobiológica de las sustancias psicoactivas. Hablo de ciencia y tecnología, de la inteligencia artificial y sus dos caras, del cannabis y otras medicinas, de la depresión y los trastornos que la acompañan, de las adicciones y los excesos, y de los altos y bajos de la existencia.
 
 ### ¿Qué es esto?  

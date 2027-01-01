@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-01T23:11:27.550Z
-modified: 2027-01-01T00:55:52.344Z
+modified: 2027-01-01T09:20:09.074Z
 ---
 
 
@@ -31,7 +31,7 @@ Aquí recaí y pausé el proyecto 😋
 
 #### Temporada 2
 Aquí empecé a grabar en horizontal y me enamoré de la cámara. Aún no sabía cómo organizar este proyecto entonces subí dos videos y medio en un año 👍🏼 pero por fin vieron un 1% de lo que hay detrás de este proyectillo.
-![](https://www.youtube.com/watch?v=sW_mznfV8LQ)
+![](https://www.youtube.com/watch?v=cvfFyXDA9DA)
 
 1. [Depresión, Adicción y Marihuana](https://www.youtube.com/watch?v=sW_mznfV8LQ)
 2. [El cannabis, Francia y un microscopio](https://www.youtube.com/watch?v=wtOCRc4VNyM&t=1s)
