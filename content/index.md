@@ -2,7 +2,7 @@
 publish: true
 title: sofiarestrepol
 created: 2026-12-31T18:47:41.158Z
-modified: 2027-01-01T10:26:06.680Z
+modified: 2027-01-01T10:51:03.471Z
 ---
 
 # Home
@@ -24,7 +24,7 @@ Este rinconcito del internet es un espacio donde documento mi mente y busco cone
 Yo soy [Sofi](https://www.instagram.com/sofiarestrepol/). Soy bióloga, desarrolladora de software y vivo enamorada de la exploración neurobiológica de las sustancias psicoactivas. Hablo de ciencia y tecnología, de la inteligencia artificial y sus dos caras, del cannabis y otras medicinas, de la depresión y los trastornos que la acompañan, de las adicciones y los excesos, y de los altos y bajos de la existencia.
 
 ### ¿Qué es esto?  
-Este espacio nació en un intento de ponerle un orden a mis pensamientos. Empezó siendo un orden cronológico, pero con el tiempo entendí que necesitaba un árbol, un grafo, un _micelio._ 
+Este espacio nació en un intento de ponerle un orden a mis pensamientos. Empezó siendo un orden cronológico, pero con el tiempo entendí que necesitaba un árbol, [un grafo](#grafo), un _micelio._ 
 
 ![[multimedia/grafo.png|grafo]]
 
