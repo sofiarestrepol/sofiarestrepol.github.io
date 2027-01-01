@@ -46,3 +46,21 @@ article :is(em, i) {
 .graph > .graph-outer {
   height: 400px;
 }
+
+// ── Grafo: líneas visibles ──
+// El tema pinta las líneas casi del mismo color del fondo (#dadada),
+// por eso no se veían. Aquí les damos un color con más contraste.
+.graph-view.color-line {
+  color: var(--gray) !important;
+}
+.graph-view.color-line-highlight {
+  color: var(--secondary) !important;
+}
+
+// ── Letra más grande en computador ──
+// Agranda todo un 12,5 % (de 16 a 18 px) solo en pantallas grandes.
+@media #{$desktop} {
+  html {
+    font-size: 112.5%;
+  }
+}
