@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-01T23:11:27.550Z
-modified: 2027-01-01T11:12:27.604Z
+modified: 2027-01-01T11:13:27.716Z
 ---
 
 
@@ -20,7 +20,7 @@ Este es un índice de todos los videos del proyecto, en un intento de dividirlo 
 #### Temporada 1
 Esta temporada fue el intento inicial de este proyecto, cuando la cámara y yo éramos enemigas y esto era un podcast. No soy muy fan, no representa lo que quería, y me da mucho cringe, pero fue un primer paso muy necesario.
 
-Súper omitible esta temporada la verdad
+*Súper omitible esta temporada la verdad.*
 
 1. [¿Qué es Bajo el Humo?](https://www.youtube.com/watch?v=CoCiQzCGoBk&list=PLcMP9dfwRs09ok_2SLWYISLFUVHhoSO6n&index=3)
 2. [Conozcámonos con preguntas de ChatGPT](https://youtu.be/J2VEUmassIE?si=3mGiPdvzv2TlEmmT)
@@ -30,7 +30,7 @@ Aquí recaí y pausé el proyecto 😋
 
 
 #### Temporada 2
-Aquí empecé a grabar en horizontal y me enamoré de la cámara. Aún no sabía cómo organizar este proyecto entonces subí dos videos y medio en un año 👍🏼 pero por fin vieron un 1% de lo que hay detrás de este proyectillo.
+*Aquí empecé a grabar en horizontal y me enamoré de la cámara.* Aún no sabía cómo organizar este proyecto entonces subí dos videos y medio en un año 👍🏼 pero por fin vieron un 1% de lo que hay detrás de este proyectillo.
 ![](https://www.youtube.com/watch?v=cvfFyXDA9DA)
 
 1. [Depresión, Adicción y Marihuana](https://www.youtube.com/watch?v=sW_mznfV8LQ)
