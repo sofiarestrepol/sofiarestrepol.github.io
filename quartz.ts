@@ -12,5 +12,13 @@ config.plugins.transformers.push({
   }),
 })
 
+// Links a otras páginas web se abren en otra pestaña. Código en quartz/static/links-externos.js
+config.plugins.transformers.push({
+  name: "LinksExternos",
+  externalResources: () => ({
+    js: [{ src: "/static/links-externos.js", loadTime: "afterDOMReady", contentType: "external" }],
+  }),
+})
+
 export default config
 export const layout = await loadQuartzLayout()

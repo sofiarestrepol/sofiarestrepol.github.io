@@ -23,15 +23,54 @@
     return n
   }
 
+  // Likes: cada navegador recuerda a qué comentarios ya les dio like.
+  const LIKES_KEY = "comentarios-likes"
+  const gustados = () => {
+    try {
+      return JSON.parse(localStorage.getItem(LIKES_KEY)) || []
+    } catch {
+      return []
+    }
+  }
+
+  function pintarLike(boton, n, activo) {
+    boton.dataset.likes = String(n)
+    boton.textContent = `${activo ? "♥" : "♡"} ${n}`
+    boton.classList.toggle("activo", activo)
+    boton.disabled = activo
+    boton.setAttribute("aria-pressed", String(activo))
+    boton.setAttribute("aria-label", activo ? `Te gusta · ${n} likes` : `Dar like · ${n} likes`)
+  }
+
+  async function darLike(id, boton) {
+    const lista = gustados()
+    if (lista.includes(id)) return
+    const antes = Number(boton.dataset.likes) || 0
+    pintarLike(boton, antes + 1, true) // se ve al instante; si falla, se devuelve
+    try {
+      const res = await fetch(`${SUPABASE_URL.replace(/\/$/, "")}/rest/v1/rpc/dar_like`, {
+        method: "POST",
+        headers,
+        body: JSON.stringify({ comentario: id }),
+      })
+      if (!res.ok) throw new Error(res.status)
+      const total = await res.json()
+      localStorage.setItem(LIKES_KEY, JSON.stringify([...lista, id]))
+      pintarLike(boton, typeof total === "number" ? total : antes + 1, true)
+    } catch {
+      pintarLike(boton, antes, false)
+    }
+  }
+
   const fecha = (iso) =>
     new Date(iso).toLocaleDateString("es-CO", { day: "numeric", month: "short", year: "numeric" })
 
   async function cargar(pagina, lista, aviso) {
     try {
-      const url =
-        `${API}?select=nombre,mensaje,creado&visible=eq.true` +
-        `&pagina=eq.${encodeURIComponent(pagina)}&order=creado.asc`
-      const res = await fetch(url, { headers })
+      const filtro = `&visible=eq.true&pagina=eq.${encodeURIComponent(pagina)}&order=creado.asc`
+      let res = await fetch(`${API}?select=id,nombre,mensaje,creado,likes${filtro}`, { headers })
+      // Si la base todavía no tiene likes (falta correr supabase/likes.sql), carga sin likes.
+      if (!res.ok) res = await fetch(`${API}?select=nombre,mensaje,creado${filtro}`, { headers })
       if (!res.ok) throw new Error(res.status)
       const filas = await res.json()
       lista.replaceChildren()
@@ -45,6 +84,12 @@
         const cab = el("div", { class: "comentario-cabecera" })
         cab.append(el("strong", {}, f.nombre), el("span", {}, ` · ${fecha(f.creado)}`))
         li.append(cab, el("p", {}, f.mensaje))
+        if (f.id !== undefined && f.likes !== undefined) {
+          const like = el("button", { type: "button", class: "comentario-like" })
+          pintarLike(like, f.likes, gustados().includes(f.id))
+          like.addEventListener("click", () => darLike(f.id, like))
+          li.append(like)
+        }
         lista.append(li)
       }
     } catch {

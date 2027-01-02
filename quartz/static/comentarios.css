@@ -17,3 +17,10 @@
 .comentarios-form button:disabled { opacity: 0.6; cursor: wait; }
 .comentarios-estado { font-size: 0.9rem; color: var(--gray); }
 .comentarios-trampa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.comentario-like {
+  margin-top: 0.35rem; font: inherit; font-size: 0.85rem; cursor: pointer;
+  color: var(--gray); background: none; border: 1px solid var(--lightgray);
+  border-radius: 999px; padding: 0.1rem 0.6rem; transition: color 0.2s, border-color 0.2s;
+}
+.comentario-like:hover { color: var(--tertiary); border-color: var(--tertiary); }
+.comentario-like.activo { color: var(--tertiary); border-color: var(--tertiary); cursor: default; }
